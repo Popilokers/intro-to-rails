@@ -108,7 +108,7 @@ GEM
     erubi (1.13.1)
     et-orbi (1.4.0)
       tzinfo
-    faker (3.5.2)
+    faker (3.5.3)
       i18n (>= 1.8.11, < 2)
     fugit (1.12.1)
       et-orbi (~> 1.4)
@@ -270,10 +270,6 @@ GEM
     rubocop-ast (1.47.1)
       parser (>= 3.3.7.2)
       prism (~> 1.4)
-    rubocop-github (0.26.0)
-      rubocop (>= 1.76)
-      rubocop-performance (>= 1.24)
-      rubocop-rails (>= 2.23)
     rubocop-performance (1.26.1)
       lint_roller (~> 1.1)
       rubocop (>= 1.75.0, < 2.0)
@@ -368,7 +364,6 @@ DEPENDENCIES
   propshaft
   puma (>= 5.0)
   rails (~> 8.0.3)
-  rubocop-github
   rubocop-rails-omakase
   selenium-webdriver
   solid_cable
